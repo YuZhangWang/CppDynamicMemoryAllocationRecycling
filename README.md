@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/75DynamicMemoryAllocationRecycling` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppDynamicMemoryAllocationRecycling`](https://github.com/YuZhangWang/CppDynamicMemoryAllocationRecycling) |
-| 配套博客 | [动态内存分配与回收](https://yuzhang.wang/project-cpp-dynamic-memory-allocation-recycling/) |
+| 配套博客 | [动态内存分配与回收](https://yuzhang.wang/194-cpp-dynamic-memory-allocation-recycling/) |
 
 ## 目录结构
 
@@ -137,7 +137,7 @@ void Initial()  // 初始化函数
 
 ## 相关文章
 
-- 博客文章：[动态内存分配与回收](https://yuzhang.wang/project-cpp-dynamic-memory-allocation-recycling/)
+- 博客文章：[动态内存分配与回收](https://yuzhang.wang/194-cpp-dynamic-memory-allocation-recycling/)
 - GitHub 仓库：[CppDynamicMemoryAllocationRecycling](https://github.com/YuZhangWang/CppDynamicMemoryAllocationRecycling)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
